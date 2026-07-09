@@ -1,0 +1,16 @@
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fuente-base);background:#fff;color:var(--negro);min-height:100vh}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit}
+ul{list-style:none}
+.contenedor{width:min(1180px,92%);margin:0 auto}
+.seccion{padding:26px 0}
+.titulo-seccion{display:flex;align-items:center;justify-content:center;gap:10px;font-size:22px;font-weight:700;color:#222;margin-bottom:20px;font-family:var(--fuente-base);text-transform:uppercase;letter-spacing:.02em}
+.titulo-seccion::before,.titulo-seccion::after{content:'';width:70px;height:1px;background:#e9c7cf}
+.corazon{color:#e58ea3;font-size:13px}
+.boton-acento,.banner-boton,.boton-ver-mas{display:inline-flex;align-items:center;justify-content:center;background:var(--rosa-boton);color:#fff;border:none;border-radius:4px;padding:10px 18px;font-size:12px;font-weight:700;letter-spacing:.02em;box-shadow:0 2px 4px rgba(0,0,0,.06)}
+.boton-acento:hover,.banner-boton:hover,.boton-ver-mas:hover{filter:brightness(.97)}
+.tarjeta-producto,.tarjeta-testimonio,.tarjeta-blanca{background:#fff;border:1px solid #efdfdf;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.03)}

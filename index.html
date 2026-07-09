@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio - VickShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="estilos/variables.css" />
+  <link rel="stylesheet" href="estilos/base.css" />
+  <link rel="stylesheet" href="estilos/encabezado.css" />
+  <link rel="stylesheet" href="estilos/portada.css" />
+  <link rel="stylesheet" href="estilos/internas.css" />
+  <link rel="stylesheet" href="estilos/pie.css" />
+  <link rel="stylesheet" href="estilos/imagenes.css" />
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const slides = Array.from(document.querySelectorAll('.hero-slide'));
+      const dots = Array.from(document.querySelectorAll('.puntos-slider span'));
+      let current = 0;
+      function show(i) {
+        slides.forEach((s, idx) => s.classList.toggle('activo', idx === i));
+        dots.forEach((d, idx) => d.classList.toggle('activo', idx === i));
+        current = i;
+      }
+      const prev = document.querySelector('.flecha-izquierda');
+      const next = document.querySelector('.flecha-derecha');
+      prev && prev.addEventListener('click', () => show((current - 1 + slides.length) % slides.length));
+      next && next.addEventListener('click', () => show((current + 1) % slides.length));
+      dots.forEach((d, idx) => d.addEventListener('click', () => show(idx)));
+      if (slides.length > 1) { setInterval(() => show((current + 1) % slides.length), 5000) }
+      show(0);
+    });
+  </script>
+</head>
+
+<body>
+  <div class="barra-superior">
+    <div class="contenedor">
+      <div>🚚 ENVÍOS GRATIS EN COMPRAS MAYORES A S/.149</div>
+      <div class="derecha"><span>PAGA EN CASA</span><span>CAMBIOS Y DEVOLUCIONES</span><span>♡</span></div>
+    </div>
+  </div>
+  <header class="encabezado"><button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    <div class="encabezado-interior"><a href="index.html">
+        <div class="logo-wrap">
+          <div class="logo-monograma">VS</div>
+          <div class="logo-texto">VICKSHOP</div>
+        </div>
+      </a>
+      <nav class="navegacion">
+        <ul>
+          <li><a href="index.html" class="activo">INICIO</a></li>
+          <li><a href="paginas/productos.html" class="">PRODUCTOS</a></li>
+          <li><a href="paginas/ofertas.html" class="">OFERTAS</a></li>
+          <li><a href="paginas/nosotros.html" class="">NOSOTROS</a></li>
+          <li><a href="paginas/contacto.html" class="">CONTACTO</a></li>
+        </ul>
+      </nav>
+      <div class="iconos-nav"><button aria-label="Buscar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg></button><a href="#" aria-label="Usuario"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21a8 8 0 0 0-16 0" />
+            <circle cx="12" cy="8" r="4" />
+          </svg></a><a href="#" class="envoltorio-carrito" aria-label="Carrito"><svg width="19" height="19"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M3 4h2l2.1 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L21 7H7.3" />
+            <circle cx="10" cy="19" r="1.6" />
+            <circle cx="18" cy="19" r="1.6" />
+          </svg><span class="insignia-carrito">2</span></a></div>
+    </div>
+  </header>
+  <main>
+    <section class="banner"><button class="flecha-slider flecha-izquierda" aria-label="Anterior"><svg width="14"
+          height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m15 18-6-6 6-6" />
+        </svg></button>
+      <div class="banner-interior hero-slide activo">
+        <div>
+          <p class="banner-etiqueta">TU ESTILO, ♥ TU ESENCIA</p>
+          <h1 class="banner-titulo">Realza tu <em>belleza</em><br>cada día</h1>
+          <p class="banner-subtitulo">Maquillaje y accesorios que te hacen sentir única y segura.</p>
+          <a href="paginas/productos.html" class="banner-boton">COMPRAR AHORA</a>
+        </div>
+        <div class="banner-imagen-lado">
+          <div class="imagen-banner"><img class="imagen-cubierta" src="imagenes/banner-hero.jpg" alt="Banner VickShop"
+              width="1200" height="430" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="banner-interior hero-slide">
+        <div>
+          <p class="banner-etiqueta">NUEVA COLECCIÓN</p>
+          <h1 class="banner-titulo">Detalles que<br><em>enamoran</em></h1>
+          <p class="banner-subtitulo">Accesorios delicados y tonos rosados para un look femenino y moderno.</p>
+          <a href="paginas/productos.html" class="banner-boton">VER COLECCIÓN</a>
+        </div>
+        <div class="banner-imagen-lado">
+          <div class="imagen-banner"><img class="imagen-cubierta" src="imagenes/oferta-hero.jpg"
+              alt="Colección VickShop" width="1200" height="430" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="banner-interior hero-slide">
+        <div>
+          <p class="banner-etiqueta">OFERTAS ESPECIALES</p>
+          <h1 class="banner-titulo">Tu rutina con<br><em>más estilo</em></h1>
+          <p class="banner-subtitulo">Encuentra maquillaje, bolsos y productos favoritos con una estética premium.</p>
+          <a href="paginas/ofertas.html" class="banner-boton">IR A OFERTAS</a>
+        </div>
+        <div class="banner-imagen-lado">
+          <div class="imagen-banner"><img class="imagen-cubierta" src="imagenes/producto-brochas.jpg"
+              alt="Productos destacados" width="1200" height="430" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="flecha-slider flecha-derecha" aria-label="Siguiente"><svg width="14" height="14"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m9 18 6-6-6-6" />
+        </svg></button>
+      <div class="puntos-slider"><span class="activo"></span><span></span><span></span></div>
+    </section>
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="titulo-seccion"><span class="corazon">♥</span> PRODUCTOS DESTACADOS</h2>
+        <div class="cuadricula-productos">
+          <article class="tarjeta-producto">
+            <div class="imagen-producto"><img class="imagen-cubierta" src="imagenes/producto-labial.jpg"
+                alt="Labial Matte Rosé" width="300" height="220" loading="lazy"></div>
+            <div class="info-producto">
+              <p class="nombre-producto">Labial Matte Rosé</p>
+              <div class="fila-precio"><span class="precio-producto">S/ 29.90</span><button class="boton-carrito-mini"
+                  aria-label="Agregar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 4h2l2.1 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L21 7H7.3" />
+                    <circle cx="10" cy="19" r="1.6" />
+                    <circle cx="18" cy="19" r="1.6" />
+                  </svg></button></div>
+            </div>
+          </article>
+          <article class="tarjeta-producto">
+            <div class="imagen-producto"><img class="imagen-cubierta" src="imagenes/producto-rubor.jpg"
+                alt="Rubor Natural Glow" width="300" height="220" loading="lazy"></div>
+            <div class="info-producto">
+              <p class="nombre-producto">Rubor Natural Glow</p>
+              <div class="fila-precio"><span class="precio-producto">S/ 34.90</span><button class="boton-carrito-mini"
+                  aria-label="Agregar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 4h2l2.1 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L21 7H7.3" />
+                    <circle cx="10" cy="19" r="1.6" />
+                    <circle cx="18" cy="19" r="1.6" />
+                  </svg></button></div>
+            </div>
+          </article>
+          <article class="tarjeta-producto">
+            <div class="imagen-producto"><img class="imagen-cubierta" src="imagenes/producto-bolso.jpg"
+                alt="Bolso Elegance Rosa" width="300" height="220" loading="lazy"></div>
+            <div class="info-producto">
+              <p class="nombre-producto">Bolso Elegance Rosa</p>
+              <div class="fila-precio"><span class="precio-producto">S/ 89.90</span><button class="boton-carrito-mini"
+                  aria-label="Agregar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 4h2l2.1 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L21 7H7.3" />
+                    <circle cx="10" cy="19" r="1.6" />
+                    <circle cx="18" cy="19" r="1.6" />
+                  </svg></button></div>
+            </div>
+          </article>
+          <article class="tarjeta-producto">
+            <div class="imagen-producto"><img class="imagen-cubierta" src="imagenes/producto-brochas.jpg"
+                alt="Set de Brochas Pro" width="300" height="220" loading="lazy"></div>
+            <div class="info-producto">
+              <p class="nombre-producto">Set de Brochas Pro</p>
+              <div class="fila-precio"><span class="precio-producto">S/ 49.90</span><button class="boton-carrito-mini"
+                  aria-label="Agregar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 4h2l2.1 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L21 7H7.3" />
+                    <circle cx="10" cy="19" r="1.6" />
+                    <circle cx="18" cy="19" r="1.6" />
+                  </svg></button></div>
+            </div>
+          </article>
+          <article class="tarjeta-producto">
+            <div class="imagen-producto"><img class="imagen-cubierta" src="imagenes/producto-perfume.jpg"
+                alt="Perfume Floral Pink" width="300" height="220" loading="lazy"></div>
+            <div class="info-producto">
+              <p class="nombre-producto">Perfume Floral Pink</p>
+              <div class="fila-precio"><span class="precio-producto">S/ 69.90</span><button class="boton-carrito-mini"
+                  aria-label="Agregar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 4h2l2.1 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L21 7H7.3" />
+                    <circle cx="10" cy="19" r="1.6" />
+                    <circle cx="18" cy="19" r="1.6" />
+                  </svg></button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="titulo-seccion"><span class="corazon">♥</span> CATEGORÍAS</h2>
+        <div class="cuadricula-categorias"><a href="paginas/productos.html" class="tarjeta-categoria">
+            <div class="area-imagen-categoria"><img src="imagenes/categoria-maquillaje.jpg" alt="MAQUILLAJE" width="400"
+                height="150" loading="lazy"></div><span class="nombre-categoria">MAQUILLAJE</span><span
+              class="boton-ver-mas">VER MÁS</span>
+          </a><a href="paginas/productos.html" class="tarjeta-categoria">
+            <div class="area-imagen-categoria"><img src="imagenes/categoria-bolsos.jpg" alt="BOLSOS" width="400"
+                height="150" loading="lazy"></div><span class="nombre-categoria">BOLSOS</span><span
+              class="boton-ver-mas">VER MÁS</span>
+          </a><a href="paginas/productos.html" class="tarjeta-categoria">
+            <div class="area-imagen-categoria"><img src="imagenes/categoria-accesorios.jpg" alt="ACCESORIOS" width="400"
+                height="150" loading="lazy"></div><span class="nombre-categoria">ACCESORIOS</span><span
+              class="boton-ver-mas">VER MÁS</span>
+          </a><a href="paginas/productos.html" class="tarjeta-categoria">
+            <div class="area-imagen-categoria"><img src="imagenes/categoria-neceseres.jpg" alt="NECESERES" width="400"
+                height="150" loading="lazy"></div><span class="nombre-categoria">NECESERES</span><span
+              class="boton-ver-mas">VER MÁS</span>
+          </a></div>
+      </div>
+    </section>
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">LO QUE DICEN NUESTRAS CLIENTES</h2>
+        <div class="cuadricula-testimonios">
+          <div class="tarjeta-testimonio">
+            <div>
+              <div class="comilla">“</div>
+              <p class="texto-testimonio">“Me encantaron los productos, la calidad es increíble y el envío fue súper
+                rápido.”</p>
+              <p class="nombre-testimonio">Valeria P.</p>
+              <p class="estrellas">★★★★★</p>
+            </div>
+            <div class="avatar-testimonio"><img src="imagenes/testimonio-1.jpg" alt="Valeria P." width="120"
+                height="120" loading="lazy"></div>
+          </div>
+          <div class="tarjeta-testimonio">
+            <div>
+              <div class="comilla">“</div>
+              <p class="texto-testimonio">“Siempre encuentro lo que necesito en VickShop. ¡100% recomendados!”</p>
+              <p class="nombre-testimonio">Camila R.</p>
+              <p class="estrellas">★★★★★</p>
+            </div>
+            <div class="avatar-testimonio"><img src="imagenes/testimonio-2.jpg" alt="Camila R." width="120" height="120"
+                loading="lazy"></div>
+          </div>
+          <div class="tarjeta-testimonio">
+            <div>
+              <div class="comilla">“</div>
+              <p class="texto-testimonio">“Los bolsos son hermosos y de excelente calidad. Volveré a comprar.”</p>
+              <p class="nombre-testimonio">Andrea M.</p>
+              <p class="estrellas">★★★★★</p>
+            </div>
+            <div class="avatar-testimonio"><img src="imagenes/testimonio-3.jpg" alt="Andrea M." width="120" height="120"
+                loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie-pagina">
+    <div class="pie-superior">
+      <div class="pie-columna"><a href="index.html">
+          <div class="logo-wrap">
+            <div class="logo-monograma">VS</div>
+            <div class="logo-texto">VICKSHOP</div>
+          </div>
+        </a>
+        <p class="pie-lema">Tu tienda online de maquillaje y accesorios femeninos.</p>
+        <div class="pie-redes"><a href="#" class="pie-red">ig</a><a href="#" class="pie-red">f</a><a href="#"
+            class="pie-red">t</a><a href="#" class="pie-red">p</a></div>
+      </div>
+      <div class="pie-columna">
+        <p class="pie-titulo">Información</p>
+        <ul>
+          <li><a href="paginas/nosotros.html">Sobre nosotros</a></li>
+          <li><a href="#">Políticas de envío</a></li>
+          <li><a href="#">Cambios y devoluciones</a></li>
+          <li><a href="#">Términos y condiciones</a></li>
+          <li><a href="#">Métodos de pago</a></li>
+        </ul>
+      </div>
+      <div class="pie-columna">
+        <p class="pie-titulo">Ayuda</p>
+        <ul>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Guía de tallas</a></li>
+          <li><a href="#">Seguimiento de pedidos</a></li>
+          <li><a href="#">Devoluciones</a></li>
+          <li><a href="paginas/contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="pie-columna">
+        <p class="pie-titulo">Contacto</p>
+        <div class="pie-contacto"><span class="pie-dato">+51 912 345 678</span><span
+            class="pie-dato">hola@vickshop.com</span><span class="pie-dato">Lima, Perú</span></div>
+      </div>
+      <div class="pie-columna">
+        <p class="pie-titulo">Suscríbete</p>
+        <p class="pie-lema">Recibe ofertas exclusivas y novedades.</p>
+        <div class="suscripcion"><input type="email" placeholder="Tu correo electrónico" /><button
+            class="suscripcion-boton">➜</button></div>
+      </div>
+    </div>
+  </footer>
+  <div class="pie-inferior">
+    <div class="pie-inferior-interior"><span>© 2026 VickShop. Todos los derechos reservados.</span>
+      <div class="pagos"><span>VISA</span><span>MC</span><span>yape</span><span>plin</span></div>
+    </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const nav = document.querySelector('.navegacion');
+      const toggle = document.querySelector('.menu-toggle');
+      if (toggle && nav) {
+        if (window.matchMedia('(max-width: 640px)').matches) {
+          toggle.style.display = 'inline-flex';
+          toggle.innerHTML = '☰';
+          toggle.style.fontSize = '24px';
+          toggle.style.width = '40px';
+          toggle.style.height = '40px';
+          toggle.style.alignItems = 'center';
+          toggle.style.justifyContent = 'center';
+          nav.style.display = 'none';
+          toggle.addEventListener('click', () => { nav.style.display = nav.style.display === 'block' ? 'none' : 'block'; nav.style.width = '100%'; nav.style.gridColumn = '1 / -1'; });
+        }
+      }
+    });
+  </script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.navegacion');
+      if (toggle && nav) {
+        const mq = window.matchMedia('(max-width: 640px)');
+        const sync = () => { if (mq.matches) { nav.hidden = true; toggle.style.display = 'inline-flex'; } else { nav.hidden = false; toggle.style.display = 'none'; nav.style.display = 'block'; } };
+        sync();
+        mq.addEventListener ? mq.addEventListener('change', sync) : mq.addListener(sync);
+        toggle.addEventListener('click', () => { nav.hidden = !nav.hidden; });
+      }
+      const slides = [...document.querySelectorAll('.hero-slide')];
+      const dots = [...document.querySelectorAll('.puntos-slider span')];
+      let i = 0;
+      function show(n) {
+        slides.forEach((s, idx) => s.classList.toggle('activo', idx === n));
+        dots.forEach((d, idx) => d.classList.toggle('activo', idx === n));
+        i = n;
+      }
+      if (slides.length) {
+        show(0);
+        document.querySelector('.flecha-izquierda')?.addEventListener('click', () => show((i - 1 + slides.length) % slides.length));
+        document.querySelector('.flecha-derecha')?.addEventListener('click', () => show((i + 1) % slides.length));
+        dots.forEach((d, idx) => d.addEventListener('click', () => show(idx)));
+        setInterval(() => show((i + 1) % slides.length), 5000);
+      }
+    });
+  </script>
+  <script>document.addEventListener('DOMContentLoaded', () => { const nav = document.querySelector('.navegacion'); const btn = document.querySelector('.menu-toggle'); if (nav && btn) { const mq = window.matchMedia('(max-width: 640px)'); const sync = () => { if (mq.matches) { btn.style.display = 'inline-flex'; nav.hidden = true } else { btn.style.display = 'none'; nav.hidden = false } }; sync(); mq.addEventListener ? mq.addEventListener('change', sync) : mq.addListener(sync); btn.addEventListener('click', () => { nav.hidden = !nav.hidden }) } });</script>
+</body>
+
+</html>

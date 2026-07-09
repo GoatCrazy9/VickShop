@@ -1,0 +1,134 @@
+.pie-pagina {
+    background: #fff2f4;
+    border-top: 1px solid #eddce1;
+    margin-top: 10px
+}
+
+.pie-superior {
+    width: min(1180px, 92%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr 1.2fr;
+    gap: 24px;
+    padding: 26px 0 20px
+}
+
+.pie-titulo {
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: #1d1d1d;
+    text-transform: uppercase
+}
+
+.pie-columna ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+.pie-columna li,
+.pie-lema,
+.pie-dato {
+    font-size: 11px;
+    color: #444;
+    line-height: 1.6
+}
+
+.pie-redes {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px
+}
+
+.pie-red {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 1px solid #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px
+}
+
+.pie-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+.suscripcion {
+    display: flex
+}
+
+.suscripcion input {
+    flex: 1;
+    border: 1px solid #e5d0d7;
+    border-right: none;
+    border-radius: 4px 0 0 4px;
+    padding: 10px;
+    font-size: 11px
+}
+
+.suscripcion-boton {
+    width: 42px;
+    background: #e87096;
+    color: #fff;
+    border-radius: 0 4px 4px 0
+}
+
+.pie-inferior {
+    background: #111;
+    color: #fff
+}
+
+.pie-inferior-interior {
+    width: min(1180px, 92%);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    font-size: 11px
+}
+
+.pagos {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    font-weight: 700
+}
+
+@media (max-width: 768px) {
+    .pie-superior {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .pie-inferior-interior {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center
+    }
+}
+
+@media (max-width: 640px) {
+    .pie-superior {
+        grid-template-columns: 1fr;
+        gap: 18px
+    }
+
+    .pie-columna {
+        text-align: center
+    }
+
+    .pie-redes,
+    .pie-contacto {
+        justify-content: center;
+        align-items: center
+    }
+
+    .suscripcion {
+        max-width: 100%
+    }
+}

@@ -1,0 +1,16 @@
+:root {
+  --fuente-base: 'Plus Jakarta Sans', Arial, sans-serif;
+  --fuente-display: 'Playfair Display', serif;
+  --rosa-claro: #faeaee;
+  --rosa-suave: #f7dbe2;
+  --rosa-boton: #e87096;
+  --rosa-boton-osc: #d95c84;
+  --rosa-texto: #ec7f9e;
+  --rosa-tarjeta: #fff4f6;
+  --gris: #666666;
+  --gris-claro: #8e8e8e;
+  --negro: #151515;
+  --borde: #eddde1;
+  --crema: #fffafa;
+  --transicion: .25s ease;
+}

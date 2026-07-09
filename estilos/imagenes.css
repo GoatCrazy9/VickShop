@@ -1,0 +1,128 @@
+.imagen-cubierta {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.imagen-producto {
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--rosado-claro);
+}
+
+.imagen-producto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transicion);
+}
+
+.tarjeta-producto:hover .imagen-producto img {
+  transform: scale(1.04);
+}
+
+.area-imagen-categoria {
+  width: 100%;
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+.area-imagen-categoria img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+
+.area-imagen-categoria::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, .35), rgba(0, 0, 0, 0) 55%);
+}
+
+.nombre-categoria,
+.boton-ver-mas {
+  position: relative;
+  z-index: 1;
+}
+
+.avatar-testimonio {
+  overflow: hidden;
+}
+
+.avatar-testimonio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imagen-banner {
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 16/7;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.imagen-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imagen-bloque {
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.imagen-bloque img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.foto-equipo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-inline: auto;
+  margin-bottom: 10px;
+}
+
+.foto-equipo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.icono-valor {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  margin-inline: auto;
+  margin-bottom: 14px;
+  background: var(--rosado);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--rosado-acento);
+}
+
+.mapa-contacto {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.mapa-contacto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
